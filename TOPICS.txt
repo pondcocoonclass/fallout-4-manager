@@ -1,0 +1,17 @@
+fallout-4
+mod-manager
+mod-profiles
+load-order
+plugin-management
+conflict-detection
+missing-masters
+f4se
+script-extender
+mod-backups
+bethesda-games
+windows-tool
+save-safety
+dependency-check
+modding-tools
+profile-switching
+fallout4-modding

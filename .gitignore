@@ -1,0 +1,11 @@
+# Local build payloads are uploaded separately and should not be committed.
+files/*.zip
+files/*.rar
+files/*.7z
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.log

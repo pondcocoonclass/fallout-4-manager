@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Fallout 4 Mod Manager banner">
+<defs>
+  <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fbf7ee"/><stop offset="1" stop-color="#f2ece0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#wash)"/>
+<circle cx="1010" cy="160" r="300" fill="#4f6b3a" fill-opacity=".10"/>
+<circle cx="1130" cy="500" r="190" fill="#8a6a2f" fill-opacity=".12"/>
+<rect x="96" y="118" width="64" height="5" rx="2.5" fill="#4f6b3a"/>
+<text x="96" y="251" fill="#23201a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Fallout 4</text><text x="96" y="349" fill="#23201a" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="82" font-weight="700" letter-spacing="-1">Mod Manager</text>
+<text x="96" y="415" fill="#6d6459" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="24">Profiles, load order and conflict checks for Fallout 4.</text>
+<text x="96" y="548" fill="#6d6459" font-family="Segoe UI, Trebuchet MS, sans-serif" font-size="17" letter-spacing=".4">Version 1.0.0  ·  Windows</text>
+</svg>

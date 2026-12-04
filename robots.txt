@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pondcocoonclass.github.io/fallout-4-manager/sitemap.xml
