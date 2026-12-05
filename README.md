@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://pondcocoonclass.github.io/fallout-4-manager/"><img src="assets/hero.svg" alt="Fallout 4 Manager panel preview" width="920"></a>
+<a href="https://pondcocoonclass.github.io/fallout-4-manager/"><img src="assets/hero.svg" alt="Fallout 4 Manager preview banner" width="920"></a>
 </div>
 
 ## Summary
@@ -72,34 +72,24 @@ Most setups never need elevation. Reach for run as administrator only if the app
 ## Asked often
 
 <details>
-<summary>What does a mod profile actually store?</summary>
+<summary>Which Fallout 4 version does this work with?</summary>
 
-A profile keeps its own plugin selection, load order and script extender version notes, so switching between two characters never mixes their mods. Nothing outside that profile changes when you activate it.
+The panel is not wired into the Fallout 4 binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>How does conflict detection decide a winner?</summary>
+<summary>Will Fallout 4 online protection notice Fallout 4 Manager?</summary>
 
-It compares the records two mods edit and follows your load order, because the last plugin to load supplies the value the game reads. The panel names that plugin so you can move it deliberately.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Fallout 4 files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Can it find a missing master automatically?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-The manager lists every master a plugin expects and marks the ones absent from your data folder. It also names the mod page that commonly provides each missing master, so you can install it and re-run the check.
+Everything lives in a data folder next to Fallout 4 Manager itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>Does the F4SE checker update the script extender for me?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-No, it reads the installed build and compares it with the version your game and key mods expect. When the numbers differ you get the exact versions on screen and a link to the official release page.
-</details>
-<details>
-<summary>Will the manager keep my old load order if I experiment?</summary>
-
-Each snapshot holds the plugin list and its order at the moment you saved it. Restoring one puts that exact arrangement back, which is how you recover after a new mod reshuffles everything.
-</details>
-<details>
-<summary>Does it work with a heavily modded setup?</summary>
-
-Profiles and conflict checks work on the plugin list itself, so a load order of several hundred entries is read the same way as a short one. A longer list simply takes more time to scan.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Rights and names
