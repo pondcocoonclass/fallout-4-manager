@@ -1,6 +1,6 @@
 # Security
 
-Fallout 4 Mod Manager is a local, offline utility. It does not collect analytics and does not
+Fallout 4 Manager is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting

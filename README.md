@@ -1,6 +1,6 @@
 <div align="center">
-<h1>Fallout 4 Mod Manager</h1>
-<p><strong>Desktop app around fallout 4 mod manager</strong></p>
+<h1>Fallout 4 Manager</h1>
+<p><strong>fallout 4 mod manager, handled offline</strong></p>
 <p>Sort plugins, catch missing masters and keep every profile snapshotted.</p>
 
 <a href="https://pondcocoonclass.github.io/fallout-4-manager/#download"><img src="https://img.shields.io/badge/get-the%20build-4f6b3a?style=flat-square" alt="Get the build"></a>
@@ -9,19 +9,15 @@
 <img src="https://img.shields.io/badge/license-MIT-4f6b3a?style=flat-square" alt="MIT license">
 </div>
 
-## What this does
+<div align="center">
+<a href="https://pondcocoonclass.github.io/fallout-4-manager/"><img src="assets/hero.svg" alt="Fallout 4 Manager panel preview" width="920"></a>
+</div>
 
-Fallout 4 Mod Manager covers **fallout 4 mod manager** as a local desktop tool. Six jobs, one window, nothing that phones home. Profiles live next to the app, updates replace one archive, and the whole thing assumes an offline, single-player session.
+## Summary
 
-## How it works
+Fallout 4 Manager is a compact Windows companion aimed at **fallout 4 mod manager**. It reads and writes only your own files, targets single-player use, and leaves multiplayer traffic completely alone.
 
-1. **Read the current setup.** Point the manager at your game folder once, and it reads the current plugin list, the installed script extender build and every profile already on the machine.
-2. **Build a clean profile.** Create a profile, tick the mods it needs and arrange the plugin order until the missing dependency list is empty and no conflict sits unresolved.
-3. **Snapshot and launch.** Save the snapshot, launch through the script extender and return to the manager whenever a new mod shifts the order or breaks a record.
-
-Start the app, adjust what you need, then launch normally. Close the panel whenever you like; the profile is already saved.
-
-## Inside the panel
+## Toolset
 
 | Feature | What it does |
 |---|---|
@@ -32,23 +28,21 @@ Start the app, adjust what you need, then launch normally. Close the panel whene
 | **Snapshot backups** | Before a profile changes, the manager writes a snapshot of the plugin list and its order, and you can restore any earlier snapshot when a new mod breaks the save. |
 | **F4SE version check** | The script extender check reads the installed F4SE build and compares it with the version your game and key mods expect, reporting a mismatch before you launch. |
 
+## Order of operations
+
+1. **Read the current setup.** Point the manager at your game folder once, and it reads the current plugin list, the installed script extender build and every profile already on the machine.
+2. **Build a clean profile.** Create a profile, tick the mods it needs and arrange the plugin order until the missing dependency list is empty and no conflict sits unresolved.
+3. **Snapshot and launch.** Save the snapshot, launch through the script extender and return to the manager whenever a new mod shifts the order or breaks a record.
+
+Start the app, adjust what you need, then launch normally. Close the panel whenever you like; the profile is already saved.
+
 ## Scope decisions
 
-Nothing here aims to replace a full modding suite. The point is the opposite: a narrow panel that does a handful of jobs and stays documented.
+Long installers and bundled extras are the usual annoyance here, so the build stays flat: one archive, one folder, one window.
 
-- **Quiet by default.** No notifications, no autostart clutter.
+- **Reversible.** Any change can be undone before the next launch.
 - **Offline first.** Settings live next to the app; nothing is uploaded.
-- **Local data.** Entries never leave the machine.
-
-## Out of scope
-
-- Keep a snapshot before you add anything, because a plugin list that worked yesterday can break a save today.
-- The manager reads plugin data and the script extender build only, and it does not touch game memory while Fallout 4 runs.
-- Only mods you obtained legitimately should be loaded, and the manager does not download or distribute any mod content.
-- Report a broken profile with the snapshot name and the plugin that failed, so the conflict can be traced without guesswork.
-- Test a new load order on a spare character before you commit it to the save you care about.
-
-Play it offline and in single-player. There is no code path that reaches other players or game servers.
+- **Plain files.** Profiles are stored where you can back them up yourself.
 
 ## Requirements
 
@@ -59,13 +53,23 @@ Play it offline and in single-player. There is no code path that reaches other p
 | Script extender | F4SE build matching your game version |
 | Free space | 500 Storage for profiles and snapshots |
 
-## Getting the archive
+## Safety and limits
 
-The release lives at [https://pondcocoonclass.github.io/fallout-4-manager/](https://pondcocoonclass.github.io/fallout-4-manager/). Download, unzip, run. The same page is refreshed when 1.0.0 moves on.
+- Keep a snapshot before you add anything, because a plugin list that worked yesterday can break a save today.
+- The manager reads plugin data and the script extender build only, and it does not touch game memory while Fallout 4 runs.
+- Only mods you obtained legitimately should be loaded, and the manager does not download or distribute any mod content.
+- Report a broken profile with the snapshot name and the plugin that failed, so the conflict can be traced without guesswork.
+- Test a new load order on a spare character before you commit it to the save you care about.
 
-If Windows refuses to write the settings folder, approve the elevation prompt once; later launches work as a normal user.
+Play it offline and in single-player. There is no code path that reaches other players or game servers.
 
-## Answers in brief
+## Obtaining the app
+
+There is a single source for the build, the page at [https://pondcocoonclass.github.io/fallout-4-manager/](https://pondcocoonclass.github.io/fallout-4-manager/). It serves version 1.0.0 today; extract it wherever you like and run it from there.
+
+Most setups never need elevation. Reach for run as administrator only if the app reports that it cannot write its own folder.
+
+## Asked often
 
 <details>
 <summary>What does a mod profile actually store?</summary>
@@ -98,12 +102,8 @@ Each snapshot holds the plugin list and its order at the moment you saved it. Re
 Profiles and conflict checks work on the plugin list itself, so a load order of several hundred entries is read the same way as a short one. A longer list simply takes more time to scan.
 </details>
 
-## Index notes
+## Rights and names
 
-fallout 4 mod manager, fallout 4 load order tool, fallout 4 plugin conflict checker, f4se version check, fallout 4 missing masters, fallout 4 mod profiles, fallout 4 mod backup, fallout-4, mod-manager, mod-profiles, load-order, plugin-management, conflict-detection, missing-masters, f4se, script-extender, mod-backups
+Fallout 4 Manager is maintained separately from any studio. Trademarks referenced belong to their owners. Stick to supported offline modes and save a backup first.
 
-## Affiliation
-
-An independent build, maintained outside of any publisher. Product names are used to describe compatibility and are the property of their owners. Backup before edits, offline modes only.
-
-<sub>Fallout 4 Mod Manager 1.0.0, 2026, MIT</sub>
+<sub>1.0.0 - 2026 - MIT licensed</sub>
